@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+</head>
+<body>
+    <p>
+        <h1> 
+            hello World!
+        </h1>
+    </p>
+<script>
+
+// OBJECT METHODS - used to do specific operations on objects  (15)
+
+// .KEYS - Returns an array of all property names (keys). 
+const user = {
+    name: "Siddharth",
+    age: 20,
+    city: "Pune"
+};
+console.log(Object.keys(user));
+
+
+// // .VALUES - Returns an array of all property values.
+// const user = {
+//     name: "Siddharth",
+//     age: 20,
+//     city: "Pune"
+// };
+// console.log(Object.values(user));
+
+
+// // .ENTRIES - Returns an array of key-value pairs.
+// const user = {
+//     name: "Siddharth",
+//     age: 20
+// };
+// console.log(Object.entries(user));
+
+
+// // .FROMENTRIES - Converts key-value pairs back into an object.
+// const arr = [
+//     ["name", "Siddharth"],
+//     ["age", 20]
+// ];
+// console.log(Object.fromEntries(arr));
+
+
+// // .ASSIGN - Copies properties from one or more objects into another object.
+// const obj1 = { a: 1 };
+// const obj2 = { b: 2 };
+// const result = Object.assign({}, obj1, obj2);
+// console.log(result);
+
+
+// // .FREEZE - Makes an object completely immutable.
+// const user = {
+//     name: "Siddharth"
+// };
+// Object.freeze(user);
+// user.name = "Rahul";
+// console.log(user);
+
+
+// // .SEAL - Prevents adding or deleting properties, but allows modifying existing ones.
+// const user = {
+//     name: "Siddharth"
+// };
+// Object.seal(user);
+// user.name = "Rahul";
+// user.age = 20;
+// console.log(user);
+
+
+// // .HASOWN - Checks whether an object has a specific property. (BOOL O/P)
+// const user = {
+//     name: "Siddharth"
+// };
+// console.log(Object.hasOwn(user, "name"));
+// console.log(Object.hasOwn(user, "age"));
+
+
+// // .CREATE - Creates a new object using another object as its prototype
+// const person = {
+//     greet() {
+//         console.log("Hello");
+//     }
+// };
+// const student = Object.create(person);
+// student.greet();
+
+
+// // .IS - Checks whether two values are exactly the same. (BOOL O/P)
+// console.log(Object.is(5, 5));
+// console.log(Object.is(5, "5"));
+
+
+// // .GETOWNPROPERTYNAME - Returns all property names of an object.
+// const user = {
+//     name: "Siddharth",
+//     age: 20
+// };
+// console.log(Object.getOwnPropertyNames(user));
+
+
+// // .GETPROPERTYPEOF - Returns the prototype of an object.
+// const obj = {};
+// console.log(Object.getPrototypeOf(obj)); // { }
+
+
+// // .SETPROPERTYPEOF - Sets the prototype of an object.
+// const animal = {
+//     sound() {
+//         console.log("Animal Sound");
+//     }
+// };
+// const dog = {};
+// Object.setPrototypeOf(dog, animal);
+// dog.sound();
+
+
+// // .PREVENTEXTENSIONS - Prevents adding new properties but allows modifying and deleting existing ones.
+// const user = {
+//     name: "Siddharth"
+// };
+// Object.preventExtensions(user);
+// user.age = 20;
+// user.name = "Rahul";
+// console.log(user);
+
+
+// // .DEFINEPROPERTY - Defines or modifies a property with custom settings.
+// const user = {};
+// Object.defineProperty(user, "name", {
+//     value: "Siddharth",
+//     writable:true
+// });
+// console.log(user.name);
+// user.name = "Rahul";
+// console.log(user.name);
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</script>
+</body>
+</html>
